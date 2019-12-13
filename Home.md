@@ -23,7 +23,7 @@ This wiki captures the documentation from the December 2019 Design Thinking work
 * [April 1 (90 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/3)
 
 ## Tasks
-To be captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/2)
+Captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/2)
 
 ## Challenges
 To be digitized from the stickie notes
