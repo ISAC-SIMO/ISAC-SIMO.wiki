@@ -1,0 +1,36 @@
+This wiki captures the documentation from the November 2019 Design Thinking workshop to determine the current state of Prometeo, the 30/60/90 day outlook for development milestones, and the roles needed to be filled by an IBM Service Corps team.
+
+## Tools
+* Zoom - Schedule TBD
+* Will use [Slack in the new Code and Response workspace](https://join.slack.com/t/code-and-response/shared_invite/enQtNzkyMDUyODg1NDU5LTdkZDhmMjJkMWI1MDk1ODc2YTc2OTEwZTI4MGI3NDI0NmZmNTg0Zjg5NTVmYzNiNTYzNzRiM2JkZjYzOWIwMWE)
+* Will use [GitHub under the Code and Response organization](https://github.com/Code-and-Response/ISAC-SIMO)
+
+## Hills
+* Pedro the foreman builder in Colombia is able to receive complete well-specified, high-quality jobs safely and is paid [some percentage] more money and more quickly, which shows that it’s worthwhile to do again and again. He is able to choose materials, know how far into a project he is, know when he will be paid, and understand the level of homeowner satisfaction so that he can take corrective action.
+
+* Maria the homeowner is notified by FINDETER that her home needs an intervention in a timely manner, is able to receive a clear proposal of the work to be done within two days, to agree to the work, and to provide her input on the work. She is able to monitor the progress of the work [digitally or some other manner], provide feedback during and after the process, and feel confident that a quality job is done quickly and safely [with the help of a mobile app and AI].
+
+* Juan the inspector is working for FINDETER and is able to ensure the quality and safety of the work done in his community is done at a better cost and in a more efficient manner so that more people get back into safe homes more quickly [some percentage]. He is able to receive notifications when work progresses so that he knows when to review digital documents or visit a site for inspection.
+
+* _Everyone has visibility into the work and notified that’s done in order to ensure it’s done well, safely, and completely._
+
+
+## Milestones
+To be digitized from the stickie notes
+
+## Tasks
+To be captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/1)
+
+## Challenges
+To be digitized from the stickie notes
+
+## Roles
+To be staffed with Build Change resources in Nepal and Colombia
+
+* Lead structural engineer
+* BIM engineers
+* Machine learning engineer
+* Hybrid mobile app developer
+* Full stack developer
+* Project manager
+* Content lead
