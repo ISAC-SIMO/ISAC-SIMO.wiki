@@ -19,7 +19,7 @@ This wiki captures the documentation from the December 2019 Design Thinking work
 To be digitized from the stickie notes
 
 ## Tasks
-To be captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/1)
+To be captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/2)
 
 ## Challenges
 To be digitized from the stickie notes
