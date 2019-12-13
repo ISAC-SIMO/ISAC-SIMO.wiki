@@ -16,7 +16,9 @@ This wiki captures the documentation from the December 2019 Design Thinking work
 
 
 ## Milestones
-To be digitized from the stickie notes
+* [February 1 (30 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/1)
+* [March 1 (60 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/2)
+* [April 1 (90 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/3)
 
 ## Tasks
 To be captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/2)
@@ -27,13 +29,13 @@ To be digitized from the stickie notes
 ## Roles
 To be staffed with Build Change resources in Nepal and Colombia
 
-* Lead structural engineer
-* BIM engineers
-* Machine learning engineer
-* Hybrid mobile app developer
-* Full stack developer
-* Project manager
-* Content lead
+* Lead structural engineer (1 needed, 1 filled)
+* BIM engineers (2 needed, 1 filled)
+* Machine learning engineer (2 needed, 1 filled)
+* Hybrid mobile app developer (3 needed, 1 filled)
+* Full stack developer (2 needed, 1 filled)
+* Project manager (1 needed, 1 filled)
+* Content lead (1 needed, 1 filled)
 
 ## Systems
 * Multi-user mobile app
