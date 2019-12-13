@@ -1,4 +1,4 @@
-This wiki captures the documentation from the November 2019 Design Thinking workshop to determine the current state of Prometeo, the 30/60/90 day outlook for development milestones, and the roles needed to be filled by an IBM Service Corps team.
+This wiki captures the documentation from the December 2019 Design Thinking workshop to determine the current state of PD3R from Build Change, the 30/60/90 day outlook for development milestones on ISAC-SIMO, and the roles needed to be filled by Build Change with IBM Code and Response assistance.
 
 ## Tools
 * Zoom - Schedule TBD
