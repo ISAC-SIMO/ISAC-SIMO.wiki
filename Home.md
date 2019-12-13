@@ -1,7 +1,8 @@
 This wiki captures the documentation from the December 2019 Design Thinking workshop to determine the current state of PD3R from Build Change, the 30/60/90 day outlook for development milestones on ISAC-SIMO, and the roles needed to be filled by Build Change with IBM Code and Response assistance.
 
 ## Tools
-* Zoom - Schedule TBD
+* Zoom - Kickoff Zoom on January 6 at potentially ~7am ET / ~5pm Nepal (TBD)
+* Zoom - Biweekly meetings as needed
 * Will use [Slack in the new Code and Response workspace](https://join.slack.com/t/code-and-response/shared_invite/enQtNzkyMDUyODg1NDU5LTdkZDhmMjJkMWI1MDk1ODc2YTc2OTEwZTI4MGI3NDI0NmZmNTg0Zjg5NTVmYzNiNTYzNzRiM2JkZjYzOWIwMWE)
 * Will use [GitHub under the Code and Response organization](https://github.com/Code-and-Response/ISAC-SIMO)
 
