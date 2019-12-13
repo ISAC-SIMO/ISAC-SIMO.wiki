@@ -34,3 +34,7 @@ To be staffed with Build Change resources in Nepal and Colombia
 * Full stack developer
 * Project manager
 * Content lead
+
+## Systems
+* Multi-user mobile app
+* Multi-user messaging
