@@ -8,3 +8,4 @@
 - [ ] Need to sort out the chaining of models (Sanjeev/Krishna to explore SPSS and other)
 - [x] Invite Lakshyana to Slack - Daniel
 - [ ] Coordinate on CGI Action Network meeting in Puerto Rico
+- [ ] Set up next call for Feb 1
