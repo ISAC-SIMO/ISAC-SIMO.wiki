@@ -17,10 +17,10 @@ This wiki captures the documentation from the December 2019 Design Thinking work
 
 
 ## Milestones
-* [February 1 (30 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/1)
-* [March 1 (60 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/2)
+* [May 15](https://github.com/Code-and-Response/ISAC-SIMO/milestone/1)
+* [June 15](https://github.com/Code-and-Response/ISAC-SIMO/milestone/2)
 * Potential IBM visit to Build Change in Bogota, Colombia in March
-* [April 1 (90 days)](https://github.com/Code-and-Response/ISAC-SIMO/milestone/3)
+* [July 15](https://github.com/Code-and-Response/ISAC-SIMO/milestone/3)
 
 ## Tasks
 Captured in the [GitHub project board](https://github.com/Code-and-Response/ISAC-SIMO/projects/2)
