@@ -3,8 +3,8 @@ This wiki captures the documentation from the December 2019 Design Thinking work
 ## Tools
 * Zoom - Kickoff Zoom on January 15 at potentially ~8am ET / ~6pm Nepal (TBD)
 * Zoom - Biweekly meetings as needed
-* Will use [Slack in the new Code and Response workspace](https://join.slack.com/t/code-and-response/shared_invite/enQtNzkyMDUyODg1NDU5LTdkZDhmMjJkMWI1MDk1ODc2YTc2OTEwZTI4MGI3NDI0NmZmNTg0Zjg5NTVmYzNiNTYzNzRiM2JkZjYzOWIwMWE)
-* Will use [GitHub under the Code and Response organization](https://github.com/Code-and-Response/ISAC-SIMO)
+* Will use [Slack in the Call for Code workspace](https://join.slack.com/t/code-and-response/shared_invite/enQtNzkyMDUyODg1NDU5LTdkZDhmMjJkMWI1MDk1ODc2YTc2OTEwZTI4MGI3NDI0NmZmNTg0Zjg5NTVmYzNiNTYzNzRiM2JkZjYzOWIwMWE)
+* Will use [GitHub under the Call for Code organization](https://github.com/Code-and-Response/ISAC-SIMO)
 
 ## Hills
 * Pedro the foreman builder in Colombia is able to receive complete well-specified, high-quality jobs safely and is paid [some percentage] more money and more quickly, which shows that it’s worthwhile to do again and again. He is able to choose materials, know how far into a project he is, know when he will be paid, and understand the level of homeowner satisfaction so that he can take corrective action.
